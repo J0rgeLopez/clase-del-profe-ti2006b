@@ -141,5 +141,5 @@ box.show()
 # MAGIC - **Limitación:** datos sintéticos y muestra pequeña (≈100 por canal); no se hizo prueba de hipótesis,
 # MAGIC   y excluir una fila de Online podría sesgar levemente ese grupo.
 # MAGIC
-# MAGIC *Cambio para la actividad de pull:* (esta línea se editará desde GitHub)
+# MAGIC *Editado desde GitHub (rama students/A01385731/stats) y verificado con pull en Databricks.*
 # MAGIC
