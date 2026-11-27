@@ -1,4 +1,8 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # MAGIC %md
 # MAGIC # basic_statistics — Estadística descriptiva con Plotly
 # MAGIC
@@ -28,12 +32,11 @@
 
 # MAGIC %md
 # MAGIC ## 1. Dependencias
-# MAGIC pandas, NumPy y Plotly vienen preinstalados en el cómputo serverless de Databricks.
-# MAGIC Si faltara alguno, descomentar la siguiente línea (se instala solo para este notebook y también aplica al Job).
+# MAGIC pandas y NumPy vienen en el cómputo serverless de Databricks; Plotly **no** (primer intento: `ModuleNotFoundError: No module named 'plotly'`). Se instala con versión fija a nivel notebook; la misma celda corre dentro del Job.
 
 # COMMAND ----------
 
-# %pip install plotly pandas numpy
+# MAGIC %pip install -q plotly==6.0.1
 
 # COMMAND ----------
 
@@ -139,4 +142,4 @@ box.show()
 # MAGIC   y excluir una fila de Online podría sesgar levemente ese grupo.
 # MAGIC
 # MAGIC *Cambio para la actividad de pull:* (esta línea se editará desde GitHub)
-
+# MAGIC
