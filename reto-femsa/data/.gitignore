@@ -1,0 +1,4 @@
+# Los datos del socio formador no se suben al repositorio
+*.csv
+*.xlsx
+!README.md
